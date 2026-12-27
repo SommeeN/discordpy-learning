@@ -5,7 +5,7 @@ on:
     branches:
       - main
     paths:
-      - ".bundle/part-09.txt"
+      - ".bundle/part-19.txt"
 
 permissions:
   contents: write

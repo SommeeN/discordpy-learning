@@ -24,6 +24,7 @@ jobs:
           mkdir -p /tmp/project
           unzip -q /tmp/docs.zip -d /tmp/project
           cp -a /tmp/project/discordpy-learning/. .
+          rm -f .github/workflows/docs.yml
           rm -rf .bundle
       - name: Commit project files
         run: |

@@ -1,0 +1,31 @@
+/* Original green-and-charcoal learning layout inspired by familiar tutorial sites. */
+:root {
+  --md-primary-fg-color: #04aa6d;
+  --md-primary-fg-color--light: #36c98f;
+  --md-primary-fg-color--dark: #038857;
+  --md-accent-fg-color: #04aa6d;
+  --lesson-green: #04aa6d;
+  --lesson-ink: #282a35;
+  --lesson-soft: #f1f3f5;
+}
+.md-header, .md-tabs { background: var(--lesson-ink); }
+.md-header__button.md-logo { color: #fff; }
+.md-tabs__link--active, .md-tabs__link:hover { color: #8ee7bd; }
+.md-sidebar--primary .md-nav__title { background: var(--lesson-ink); color: #fff; }
+.md-nav__link--active { color: var(--lesson-green) !important; font-weight: 700; }
+.md-typeset h1 { color: var(--lesson-ink); font-weight: 800; }
+.md-typeset h2 { border-bottom: 2px solid #e7ecef; padding-bottom: .35rem; }
+.md-typeset .admonition.tip, .md-typeset details.tip { border-color: var(--lesson-green); }
+.md-typeset .admonition.tip > .admonition-title, .md-typeset details.tip > summary { background: #e8f8f1; }
+.md-typeset .admonition.example, .md-typeset details.example { border-color: #2196f3; }
+.md-typeset .admonition.warning, .md-typeset details.warning { border-color: #ff9800; }
+.md-typeset code { border-radius: .25rem; }
+.md-typeset pre > code { border-radius: .4rem; }
+.md-typeset .grid.cards > ul > li { border-top: .25rem solid var(--lesson-green); }
+.md-typeset .lesson-tag { display: inline-block; padding: .15rem .55rem; margin: 0 .2rem .4rem 0; border-radius: .25rem; background: #e8f8f1; color: #08764e; font-size: .75rem; font-weight: 700; }
+.md-typeset .code-caption { color: #65727d; font-size: .8rem; margin-top: -.5rem; }
+.md-typeset .site-note { border-left: .25rem solid var(--lesson-green); padding: .65rem 1rem; background: var(--lesson-soft); }
+[data-md-color-scheme="slate"] .md-typeset h1 { color: var(--md-default-fg-color); }
+[data-md-color-scheme="slate"] .md-typeset .admonition.tip > .admonition-title,
+[data-md-color-scheme="slate"] .md-typeset details.tip > summary { background: #123d30; }
+[data-md-color-scheme="slate"] .md-typeset .lesson-tag { background: #123d30; color: #9ce8c6; }

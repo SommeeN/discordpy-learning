@@ -1,0 +1,120 @@
+site_name: Discord.py Learning
+site_description: A practical, W3Schools-inspired tutorial for building Discord bots with discord.py.
+site_url: !ENV [READTHEDOCS_CANONICAL_URL, "https://discordpy-learning.readthedocs.io/en/latest/"]
+repo_name: Discord.py Learning
+repo_url: https://github.com/SommeeN/discordpy-learning
+edit_uri: edit/main/docs/
+
+copyright: Copyright &copy; 2026 Discord.py Learning contributors
+
+theme:
+  name: material
+  language: en
+  logo: null
+  favicon: null
+  palette:
+    - scheme: default
+      primary: green
+      accent: light green
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: green
+      accent: light green
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - navigation.tracking
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.code.annotate
+
+extra_css:
+  - assets/custom.css
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+
+plugins:
+  - search
+
+nav:
+  - Home: index.md
+  - Getting Started:
+      - Introduction: getting-started/introduction.md
+      - Installation: getting-started/installation.md
+      - Create a Bot: getting-started/create-a-bot.md
+      - Your First Bot: getting-started/first-bot.md
+      - Intents: getting-started/intents.md
+      - Project Structure: getting-started/project-structure.md
+  - Python & Discord Basics:
+      - Async and Await: basics/async.md
+      - Events: basics/events.md
+      - Messages and Channels: basics/messages.md
+      - Servers, Members and Users: basics/guilds-members.md
+      - Embeds and Files: basics/embeds-files.md
+      - Permissions: basics/permissions.md
+      - Reactions: basics/reactions.md
+      - Roles and Channels: basics/roles-channels.md
+      - Threads and Forums: basics/threads-forums.md
+      - Presence and Activities: basics/presence-activity.md
+  - Prefix Commands:
+      - Commands Overview: commands/overview.md
+      - Arguments and Converters: commands/arguments.md
+      - Checks and Cooldowns: commands/checks-cooldowns.md
+      - Error Handling: commands/errors.md
+      - Cogs and Extensions: commands/cogs-extensions.md
+      - Hybrid Commands: commands/hybrid.md
+  - Slash Commands & UI:
+      - Application Commands: interactions/application-commands.md
+      - Interaction Responses: interactions/responses.md
+      - Buttons and Selects: interactions/views.md
+      - Modals: interactions/modals.md
+      - Autocomplete and Groups: interactions/advanced-commands.md
+      - Command Access: interactions/command-access.md
+  - Advanced Guides:
+      - Background Tasks: advanced/tasks.md
+      - Voice: advanced/voice.md
+      - Webhooks: advanced/webhooks.md
+      - Sharding and Caching: advanced/sharding-cache.md
+      - Configuration and Security: advanced/security.md
+      - Logging and Debugging: advanced/debugging.md
+      - Deployment: advanced/deployment.md
+      - Common Patterns: advanced/patterns.md
+      - Moderation: advanced/moderation.md
+      - Databases: advanced/database.md
+      - Testing: advanced/testing.md
+  - Reference:
+      - API Quick Reference: reference/api-quick-reference.md
+      - Common Objects: reference/common-objects.md
+      - Glossary: glossary.md
+      - FAQ: faq.md
+      - Projects: projects.md
+      - Resources: resources.md

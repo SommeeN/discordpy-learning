@@ -5,7 +5,7 @@ on:
     branches:
       - main
     paths:
-      - ".bundle/part-17.txt"
+      - ".bundle/trigger.txt"
 
 permissions:
   contents: write
